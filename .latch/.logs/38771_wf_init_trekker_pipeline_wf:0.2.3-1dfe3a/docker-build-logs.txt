@@ -1,0 +1,946 @@
+Step 1/18 : from 812206152185.dkr.ecr.us-west-2.amazonaws.com/latch-base:fe0b-main
+
+
+ ---> f23c37efcd53
+
+Step 2/18 : workdir /tmp/docker-build/work/
+
+
+ ---> Using cache
+
+ ---> dd16c2d4f334
+
+Step 3/18 : shell [     "/usr/bin/env", "bash",     "-o", "errexit",     "-o", "pipefail",     "-o", "nounset",     "-o", "verbose",     "-o", "errtrace",     "-O", "inherit_errexit",     "-O", "shift_verbose",     "-c" ]
+
+
+ ---> Using cache
+
+ ---> aaada0c60239
+
+Step 4/18 : env TZ='Etc/UTC'
+
+
+ ---> Using cache
+
+ ---> d6869bc03deb
+
+Step 5/18 : env LANG='en_US.UTF-8'
+
+
+ ---> Using cache
+
+ ---> ae2f7ca65880
+
+Step 6/18 : arg DEBIAN_FRONTEND=noninteractive
+
+
+ ---> Using cache
+
+ ---> f029b3f36a86
+
+Step 7/18 : run pip install latch==2.65.1
+
+
+ ---> Running in 13737cf3db12
+
+[91mpip install latch==2.65.1
+[0m
+Collecting latch==2.65.1
+
+  Downloading latch-2.65.1-py3-none-any.whl (283 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 283.8/283.8 kB 3.9 MB/s eta 0:00:00
+
+
+Collecting click>=8.0
+
+  Downloading click-8.1.8-py3-none-any.whl (98 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 98.2/98.2 kB 2.9 MB/s eta 0:00:00
+
+Collecting paramiko>=3.4.0
+
+  Downloading paramiko-4.0.0-py3-none-any.whl (223 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 223.9/223.9 kB 5.8 MB/s eta 0:00:00
+
+
+Collecting kubernetes>=24.2.0
+
+  Downloading kubernetes-33.1.0-py2.py3-none-any.whl (1.9 MB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 18.9 MB/s eta 0:00:00
+
+
+Collecting requests-toolbelt==1.0.0
+
+  Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.5/54.5 kB 814.8 kB/s eta 0:00:00
+
+
+Collecting requests>=2.28.1
+
+  Downloading requests-2.32.5-py3-none-any.whl (64 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 64.7/64.7 kB 1.3 MB/s eta 0:00:00
+
+
+Collecting scp>=0.14.0
+
+  Downloading scp-0.15.0-py2.py3-none-any.whl (8.8 kB)
+
+Collecting lytekit==0.15.28
+
+  Downloading lytekit-0.15.28-py3-none-any.whl (385 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 385.9/385.9 kB 10.7 MB/s eta 0:00:00
+
+Collecting pyjwt>=0.2.0
+
+  Downloading PyJWT-2.10.1-py3-none-any.whl (22 kB)
+
+Collecting websockets==11.0.3
+
+  Downloading websockets-11.0.3-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (129 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 129.7/129.7 kB 2.9 MB/s eta 0:00:00
+
+
+Collecting tqdm>=4.63.0
+
+  Downloading tqdm-4.67.1-py3-none-any.whl (78 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 78.5/78.5 kB 1.7 MB/s eta 0:00:00
+
+Collecting asyncssh==2.13.2
+
+  Downloading asyncssh-2.13.2-py3-none-any.whl (349 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 349.3/349.3 kB 7.6 MB/s eta 0:00:00
+
+Collecting gql==3.5.0
+
+  Downloading gql-3.5.0-py2.py3-none-any.whl (74 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 74.0/74.0 kB 1.8 MB/s eta 0:00:00
+
+
+Collecting lytekitplugins-pods==0.7.4
+
+  Downloading lytekitplugins_pods-0.7.4-py3-none-any.whl (8.5 kB)
+
+Collecting dill>=0.4.0
+
+  Downloading dill-0.4.0-py3-none-any.whl (119 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 119.7/119.7 kB 2.5 MB/s eta 0:00:00
+
+
+Collecting setuptools>=75.3.0
+
+  Downloading setuptools-80.9.0-py3-none-any.whl (1.2 MB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 21.7 MB/s eta 0:00:00
+
+Collecting pyxattr>=0.8.1
+
+  Downloading pyxattr-0.8.1.tar.gz (38 kB)
+
+  Preparing metadata (setup.py): started
+
+  Preparing metadata (setup.py): finished with status 'done'
+
+Requirement already satisfied: boto3>=1.26.0 in /usr/local/lib/python3.9/site-packages (from latch==2.65.1) (1.26.161)
+
+Collecting latch-persistence>=0.1.5
+
+  Downloading latch_persistence-0.1.5-py3-none-any.whl (11 kB)
+
+Collecting aioconsole==0.6.1
+
+  Downloading aioconsole-0.6.1-py3-none-any.whl (30 kB)
+
+Collecting docker>=7.1.0
+
+  Downloading docker-7.1.0-py3-none-any.whl (147 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 147.8/147.8 kB 3.6 MB/s eta 0:00:00
+
+Collecting orjson>=3.10.12
+
+  Downloading orjson-3.11.3-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (132 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 132.7/132.7 kB 3.3 MB/s eta 0:00:00
+
+
+Collecting apscheduler>=3.10.0
+
+  Downloading APScheduler-3.11.0-py3-none-any.whl (64 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 64.0/64.0 kB 1.6 MB/s eta 0:00:00
+
+
+Requirement already satisfied: python-dateutil>=2.8 in /usr/local/lib/python3.9/site-packages (from latch==2.65.1) (2.8.2)
+
+Collecting gitpython==3.1.40
+
+  Downloading GitPython-3.1.40-py3-none-any.whl (190 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 190.6/190.6 kB 5.3 MB/s eta 0:00:00
+
+Collecting watchfiles==0.19.0
+
+  Downloading watchfiles-0.19.0-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.3 MB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 19.5 MB/s eta 0:00:00
+
+
+Collecting typing-extensions>=4.12.0
+
+  Downloading typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44.6/44.6 kB 951.3 kB/s eta 0:00:00
+
+Collecting graphql-core==3.2.3
+
+  Downloading graphql_core-3.2.3-py3-none-any.whl (202 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 202.9/202.9 kB 4.6 MB/s eta 0:00:00
+
+
+Collecting cryptography>=3.1
+
+  Downloading cryptography-46.0.1-cp38-abi3-manylinux_2_28_x86_64.whl (4.6 MB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.6/4.6 MB 52.9 MB/s eta 0:00:00
+
+
+Collecting gitdb<5,>=4.0.1
+
+  Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.8/62.8 kB 1.3 MB/s eta 0:00:00
+
+
+Collecting anyio<5,>=3.0
+
+  Downloading anyio-4.11.0-py3-none-any.whl (109 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 109.1/109.1 kB 2.9 MB/s eta 0:00:00
+
+
+Collecting backoff<3.0,>=1.11.1
+
+  Downloading backoff-2.2.1-py3-none-any.whl (15 kB)
+
+Collecting yarl<2.0,>=1.6
+
+  Downloading yarl-1.20.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (327 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 327.3/327.3 kB 7.8 MB/s eta 0:00:00
+
+Collecting grpcio!=1.45.0,<2.0,>=1.43.0
+
+  Downloading grpcio-1.75.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.5 MB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.5/6.5 MB 55.4 MB/s eta 0:00:00
+
+
+Collecting statsd<4.0.0,>=3.0.0
+
+  Downloading statsd-3.3.0-py2.py3-none-any.whl (11 kB)
+
+Collecting dataclasses-json<=0.5.6,>=0.5.2
+
+  Downloading dataclasses_json-0.5.6-py3-none-any.whl (25 kB)
+
+Collecting marshmallow-jsonschema>=0.12.0
+
+  Downloading marshmallow_jsonschema-0.13.0-py3-none-any.whl (11 kB)
+
+Collecting marshmallow_enum
+
+  Downloading marshmallow_enum-1.5.1-py2.py3-none-any.whl (4.2 kB)
+
+Collecting lyteidl==0.2.1
+
+  Downloading lyteidl-0.2.1-py3-none-any.whl (206 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 206.9/206.9 kB 4.6 MB/s eta 0:00:00
+
+
+Collecting python-json-logger>=2.0.0
+
+  Downloading python_json_logger-3.3.0-py3-none-any.whl (15 kB)
+
+Collecting croniter<4.0.0,>=0.3.20
+
+  Downloading croniter-3.0.4-py2.py3-none-any.whl (23 kB)
+
+Collecting natsort>=7.0.1
+
+  Downloading natsort-8.4.0-py3-none-any.whl (38 kB)
+
+Collecting responses>=0.10.7
+
+  Downloading responses-0.25.8-py3-none-any.whl (34 kB)
+
+Collecting diskcache>=5.2.1
+
+  Downloading diskcache-5.6.3-py3-none-any.whl (45 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.5/45.5 kB 1.0 MB/s eta 0:00:00
+
+Requirement already satisfied: wheel<1.0.0,>=0.30.0 in /usr/local/lib/python3.9/site-packages (from lytekit==0.15.28->latch==2.65.1) (0.40.0)
+
+Collecting cookiecutter>=1.7.3
+
+  Downloading cookiecutter-2.6.0-py3-none-any.whl (39 kB)
+
+Collecting docstring-parser>=0.9.0
+
+  Downloading docstring_parser-0.17.0-py3-none-any.whl (36 kB)
+
+Collecting deprecated<2.0,>=1.0
+
+  Downloading Deprecated-1.2.18-py2.py3-none-any.whl (10.0 kB)
+
+Collecting keyring>=18.0.1
+
+  Downloading keyring-25.6.0-py3-none-any.whl (39 kB)
+
+Collecting sortedcontainers<3.0.0,>=1.5.9
+
+  Downloading sortedcontainers-2.4.0-py2.py3-none-any.whl (29 kB)
+
+Requirement already satisfied: urllib3<2.0.0,>=1.22 in /usr/local/lib/python3.9/site-packages (from lytekit==0.15.28->latch==2.65.1) (1.26.16)
+
+Collecting pytz
+
+  Downloading pytz-2025.2-py2.py3-none-any.whl (509 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 509.2/509.2 kB 13.7 MB/s eta 0:00:00
+
+
+Collecting retry==0.9.2
+
+  Downloading retry-0.9.2-py2.py3-none-any.whl (8.0 kB)
+
+Collecting jsonschema>=4.5.1
+
+  Downloading jsonschema-4.25.1-py3-none-any.whl (90 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 90.0/90.0 kB 2.4 MB/s eta 0:00:00
+
+
+Collecting wrapt<2.0.0,>=1.0.0
+
+  Downloading wrapt-1.17.3-cp39-cp39-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (81 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 81.7/81.7 kB 1.5 MB/s eta 0:00:00
+
+
+Collecting memory_profiler==0.61.0
+
+  Downloading memory_profiler-0.61.0-py3-none-any.whl (31 kB)
+
+Collecting docker-image-py>=0.1.10
+
+  Downloading docker_image_py-0.1.13-py3-none-any.whl (8.9 kB)
+
+Collecting pytimeparse<2.0.0,>=1.1.8
+
+  Downloading pytimeparse-1.1.8-py2.py3-none-any.whl (10.0 kB)
+
+Collecting cloudpickle>=2.0.0
+
+  Downloading cloudpickle-3.1.1-py3-none-any.whl (20 kB)
+
+Collecting grpcio-status!=1.45.0,>=1.43
+
+  Downloading grpcio_status-1.75.0-py3-none-any.whl (14 kB)
+
+Collecting protobuf<4,>=3.6.1
+
+  Downloading protobuf-3.20.3-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.whl (1.0 MB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.0/1.0 MB 22.6 MB/s eta 0:00:00
+
+
+Collecting protoc-gen-swagger
+
+  Downloading protoc_gen_swagger-0.1.0-py2.py3-none-any.whl (9.4 kB)
+
+Collecting googleapis-common-protos
+
+  Downloading googleapis_common_protos-1.70.0-py3-none-any.whl (294 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 294.5/294.5 kB 6.9 MB/s eta 0:00:00
+
+
+Collecting psutil
+
+  Downloading psutil-7.1.0-cp36-abi3-manylinux_2_12_x86_64.manylinux2010_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (291 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 291.2/291.2 kB 6.5 MB/s eta 0:00:00
+
+
+Collecting py<2.0.0,>=1.4.26
+
+  Downloading py-1.11.0-py2.py3-none-any.whl (98 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 98.7/98.7 kB 2.1 MB/s eta 0:00:00
+
+
+Collecting decorator>=3.4.2
+
+  Downloading decorator-5.2.1-py3-none-any.whl (9.2 kB)
+
+Collecting tzlocal>=3.0
+
+  Downloading tzlocal-5.3.1-py3-none-any.whl (18 kB)
+
+Requirement already satisfied: botocore<1.30.0,>=1.29.161 in /usr/local/lib/python3.9/site-packages (from boto3>=1.26.0->latch==2.65.1) (1.29.161)
+
+Requirement already satisfied: jmespath<2.0.0,>=0.7.1 in /usr/local/lib/python3.9/site-packages (from boto3>=1.26.0->latch==2.65.1) (1.0.1)
+
+Requirement already satisfied: s3transfer<0.7.0,>=0.6.0 in /usr/local/lib/python3.9/site-packages (from boto3>=1.26.0->latch==2.65.1) (0.6.1)
+
+Collecting certifi>=14.05.14
+
+  Downloading certifi-2025.8.3-py3-none-any.whl (161 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 161.2/161.2 kB 5.0 MB/s eta 0:00:00
+
+
+Collecting google-auth>=1.0.1
+
+  Downloading google_auth-2.40.3-py2.py3-none-any.whl (216 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 216.1/216.1 kB 5.7 MB/s eta 0:00:00
+
+
+Requirement already satisfied: six>=1.9.0 in /usr/local/lib/python3.9/site-packages (from kubernetes>=24.2.0->latch==2.65.1) (1.16.0)
+
+Collecting requests-oauthlib
+
+  Downloading requests_oauthlib-2.0.0-py2.py3-none-any.whl (24 kB)
+
+Collecting oauthlib>=3.2.2
+
+  Downloading oauthlib-3.3.1-py3-none-any.whl (160 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 160.1/160.1 kB 3.7 MB/s eta 0:00:00
+
+
+Collecting websocket-client!=0.40.0,!=0.41.*,!=0.42.*,>=0.32.0
+
+  Downloading websocket_client-1.8.0-py3-none-any.whl (58 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58.8/58.8 kB 1.0 MB/s eta 0:00:00
+
+
+Collecting durationpy>=0.7
+
+  Downloading durationpy-0.10-py3-none-any.whl (3.9 kB)
+
+Requirement already satisfied: pyyaml>=5.4.1 in /usr/local/lib/python3.9/site-packages (from kubernetes>=24.2.0->latch==2.65.1) (5.4.1)
+
+Collecting bcrypt>=3.2
+
+  Downloading bcrypt-4.3.0-cp39-abi3-manylinux_2_28_x86_64.whl (284 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 284.5/284.5 kB 7.1 MB/s eta 0:00:00
+
+Collecting invoke>=2.0
+
+  Downloading invoke-2.2.0-py3-none-any.whl (160 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 160.3/160.3 kB 3.8 MB/s eta 0:00:00
+
+
+Collecting pynacl>=1.5
+
+  Downloading pynacl-1.6.0-cp38-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (1.4 MB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.4/1.4 MB 23.0 MB/s eta 0:00:00
+
+
+Collecting charset_normalizer<4,>=2
+
+  Downloading charset_normalizer-3.4.3-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (152 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 152.5/152.5 kB 3.0 MB/s eta 0:00:00
+
+
+Collecting idna<4,>=2.5
+
+  Downloading idna-3.10-py3-none-any.whl (70 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 70.4/70.4 kB 1.6 MB/s eta 0:00:00
+
+Collecting exceptiongroup>=1.0.2
+
+  Downloading exceptiongroup-1.3.0-py3-none-any.whl (16 kB)
+
+Collecting sniffio>=1.1
+
+  Downloading sniffio-1.3.1-py3-none-any.whl (10 kB)
+
+Collecting binaryornot>=0.4.4
+
+  Downloading binaryornot-0.4.4-py2.py3-none-any.whl (9.0 kB)
+
+Collecting python-slugify>=4.0.0
+
+  Downloading python_slugify-8.0.4-py2.py3-none-any.whl (10 kB)
+
+Collecting Jinja2<4.0.0,>=2.7
+
+  Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 4.3 MB/s eta 0:00:00
+
+Collecting rich
+
+  Downloading rich-14.1.0-py3-none-any.whl (243 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 243.4/243.4 kB 6.3 MB/s eta 0:00:00
+
+Collecting arrow
+
+  Downloading arrow-1.3.0-py3-none-any.whl (66 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66.4/66.4 kB 2.0 MB/s eta 0:00:00
+
+Collecting cffi>=2.0.0
+
+  Downloading cffi-2.0.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (216 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 216.5/216.5 kB 4.1 MB/s eta 0:00:00
+
+
+Collecting typing-inspect>=0.4.0
+
+  Downloading typing_inspect-0.9.0-py3-none-any.whl (8.8 kB)
+
+Collecting marshmallow<4.0.0,>=3.3.0
+
+  Downloading marshmallow-3.26.1-py3-none-any.whl (50 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 50.9/50.9 kB 1.3 MB/s eta 0:00:00
+
+
+Collecting regex>=2019.4.14
+
+  Downloading regex-2025.9.18-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (789 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 789.5/789.5 kB 21.4 MB/s eta 0:00:00
+
+Collecting smmap<6,>=3.0.1
+
+  Downloading smmap-5.0.2-py3-none-any.whl (24 kB)
+
+Collecting cachetools<6.0,>=2.0.0
+
+  Downloading cachetools-5.5.2-py3-none-any.whl (10 kB)
+
+Collecting pyasn1-modules>=0.2.1
+
+  Downloading pyasn1_modules-0.4.2-py3-none-any.whl (181 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 181.3/181.3 kB 5.4 MB/s eta 0:00:00
+
+
+Requirement already satisfied: rsa<5,>=3.1.4 in /usr/local/lib/python3.9/site-packages (from google-auth>=1.0.1->kubernetes>=24.2.0->latch==2.65.1) (4.7.2)
+
+Collecting grpcio-status!=1.45.0,>=1.43
+
+  Downloading grpcio_status-1.74.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.73.1-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.73.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.72.2-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.72.1-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.71.2-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.71.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.70.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.69.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.68.1-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.68.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.67.1-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.67.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.66.2-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.66.1-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.66.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.65.5-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.65.4-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.65.2-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.65.1-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.64.3-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.64.1-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.64.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.63.2-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.63.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.62.3-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.62.2-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.62.1-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.62.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.61.3-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.60.2-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.60.1-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.60.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.59.5-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.59.3-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.59.2-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.59.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.58.3-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.58.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.57.0-py3-none-any.whl (5.1 kB)
+
+  Downloading grpcio_status-1.56.2-py3-none-any.whl (5.1 kB)
+
+  Downloading grpcio_status-1.56.0-py3-none-any.whl (5.1 kB)
+
+  Downloading grpcio_status-1.55.3-py3-none-any.whl (5.1 kB)
+
+  Downloading grpcio_status-1.54.3-py3-none-any.whl (5.1 kB)
+
+  Downloading grpcio_status-1.54.2-py3-none-any.whl (5.1 kB)
+
+  Downloading grpcio_status-1.54.0-py3-none-any.whl (5.1 kB)
+
+  Downloading grpcio_status-1.53.2-py3-none-any.whl (5.1 kB)
+
+  Downloading grpcio_status-1.53.1-py3-none-any.whl (5.1 kB)
+
+  Downloading grpcio_status-1.53.0-py3-none-any.whl (5.1 kB)
+
+  Downloading grpcio_status-1.51.3-py3-none-any.whl (5.1 kB)
+
+  Downloading grpcio_status-1.51.1-py3-none-any.whl (5.1 kB)
+
+  Downloading grpcio_status-1.50.0-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.49.1-py3-none-any.whl (14 kB)
+
+  Downloading grpcio_status-1.48.2-py3-none-any.whl (14 kB)
+
+Collecting referencing>=0.28.4
+
+  Downloading referencing-0.36.2-py3-none-any.whl (26 kB)
+
+Collecting jsonschema-specifications>=2023.03.6
+
+  Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+
+Collecting attrs>=22.2.0
+
+  Downloading attrs-25.3.0-py3-none-any.whl (63 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63.8/63.8 kB 2.2 MB/s eta 0:00:00
+
+
+Collecting rpds-py>=0.7.1
+
+  Downloading rpds_py-0.27.1-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (384 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 384.4/384.4 kB 11.5 MB/s eta 0:00:00
+
+
+Collecting importlib_metadata>=4.11.4
+
+  Downloading importlib_metadata-8.7.0-py3-none-any.whl (27 kB)
+
+Collecting jaraco.context
+
+  Downloading jaraco.context-6.0.1-py3-none-any.whl (6.8 kB)
+
+Collecting jaraco.functools
+
+  Downloading jaraco_functools-4.3.0-py3-none-any.whl (10 kB)
+
+Collecting jeepney>=0.4.2
+
+  Downloading jeepney-0.9.0-py3-none-any.whl (49 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 49.0/49.0 kB 2.4 MB/s eta 0:00:00
+
+
+Collecting jaraco.classes
+
+  Downloading jaraco.classes-3.4.0-py3-none-any.whl (6.8 kB)
+
+Collecting SecretStorage>=3.2
+
+  Downloading SecretStorage-3.3.3-py3-none-any.whl (15 kB)
+
+Collecting multidict>=4.0
+
+  Downloading multidict-6.6.4-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (239 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 239.2/239.2 kB 6.7 MB/s eta 0:00:00
+
+
+Collecting propcache>=0.2.1
+
+  Downloading propcache-0.3.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (200 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 200.2/200.2 kB 5.4 MB/s eta 0:00:00
+
+Collecting chardet>=3.0.2
+
+  Downloading chardet-5.2.0-py3-none-any.whl (199 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 199.4/199.4 kB 4.1 MB/s eta 0:00:00
+
+Collecting pycparser
+
+  Downloading pycparser-2.23-py3-none-any.whl (118 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 118.1/118.1 kB 3.4 MB/s eta 0:00:00
+
+
+Collecting zipp>=3.20
+
+  Downloading zipp-3.23.0-py3-none-any.whl (10 kB)
+
+Collecting MarkupSafe>=2.0
+
+  Downloading MarkupSafe-3.0.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (20 kB)
+
+Collecting packaging>=17.0
+
+  Downloading packaging-25.0-py3-none-any.whl (66 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66.5/66.5 kB 2.0 MB/s eta 0:00:00
+
+Collecting pyasn1<0.7.0,>=0.6.1
+
+  Downloading pyasn1-0.6.1-py3-none-any.whl (83 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 83.1/83.1 kB 2.0 MB/s eta 0:00:00
+
+
+Collecting text-unidecode>=1.3
+
+  Downloading text_unidecode-1.3-py2.py3-none-any.whl (78 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 78.2/78.2 kB 3.3 MB/s eta 0:00:00
+
+Collecting mypy-extensions>=0.3.0
+
+  Downloading mypy_extensions-1.1.0-py3-none-any.whl (5.0 kB)
+
+Collecting types-python-dateutil>=2.8.10
+
+  Downloading types_python_dateutil-2.9.0.20250822-py3-none-any.whl (17 kB)
+
+Collecting more-itertools
+
+  Downloading more_itertools-10.8.0-py3-none-any.whl (69 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.7/69.7 kB 1.8 MB/s eta 0:00:00
+
+
+Collecting backports.tarfile
+
+  Downloading backports.tarfile-1.2.0-py3-none-any.whl (30 kB)
+
+Collecting markdown-it-py>=2.2.0
+
+  Downloading markdown_it_py-3.0.0-py3-none-any.whl (87 kB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 87.5/87.5 kB 2.9 MB/s eta 0:00:00
+
+
+Collecting pygments<3.0.0,>=2.13.0
+
+  Downloading pygments-2.19.2-py3-none-any.whl (1.2 MB)
+
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 28.2 MB/s eta 0:00:00
+
+
+Collecting mdurl~=0.1
+
+  Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+
+Building wheels for collected packages: pyxattr
+
+  Building wheel for pyxattr (setup.py): started
+
+  Building wheel for pyxattr (setup.py): finished with status 'done'
+
+  Created wheel for pyxattr: filename=pyxattr-0.8.1-cp39-cp39-linux_x86_64.whl size=46019 sha256=f389f19f233b813d9195a6c5617996f257aba1d8fba35f1e8f446aafaa98b3ef
+
+  Stored in directory: /root/.cache/pip/wheels/3a/5b/bf/36e124e3765895a98b89d80966f1f54c0da6b51df6e34dfebc
+
+Successfully built pyxattr
+
+Installing collected packages: text-unidecode, statsd, sortedcontainers, pytz, pytimeparse, durationpy, zipp, wrapt, websockets, websocket-client, tzlocal, typing-extensions, types-python-dateutil, tqdm, sniffio, smmap, setuptools, rpds-py, regex, pyxattr, python-slugify, pyjwt, pygments, pycparser, pyasn1, py, psutil, protobuf, propcache, packaging, orjson, oauthlib, natsort, mypy-extensions, more-itertools, mdurl, MarkupSafe, jeepney, invoke, idna, graphql-core, docstring-parser, diskcache, dill, decorator, cloudpickle, click, charset_normalizer, chardet, certifi, cachetools, bcrypt, backports.tarfile, backoff, attrs, aioconsole, typing-inspect, retry, requests, referencing, python-json-logger, pyasn1-modules, protoc-gen-swagger, multidict, memory_profiler, marshmallow, markdown-it-py, Jinja2, jaraco.functools, jaraco.context, jaraco.classes, importlib_metadata, grpcio, googleapis-common-protos, gitdb, exceptiongroup, docker-image-py, deprecated, croniter, cffi, binaryornot, arrow, apscheduler, yarl, rich, responses, requests-toolbelt, requests-oauthlib, pynacl, marshmallow-jsonschema, marshmallow_enum, lyteidl, latch-persistence, jsonschema-specifications, grpcio-status, google-auth, gitpython, docker, cryptography, anyio, watchfiles, SecretStorage, paramiko, kubernetes, jsonschema, gql, dataclasses-json, cookiecutter, asyncssh, scp, keyring, lytekit, lytekitplugins-pods, latch
+
+  Attempting uninstall: setuptools
+
+    Found existing installation: setuptools 58.1.0
+
+    Uninstalling setuptools-58.1.0:
+
+      Successfully uninstalled setuptools-58.1.0
+
+  Attempting uninstall: pyasn1
+
+    Found existing installation: pyasn1 0.5.0
+
+    Uninstalling pyasn1-0.5.0:
+
+      Successfully uninstalled pyasn1-0.5.0
+
+Successfully installed Jinja2-3.1.6 MarkupSafe-3.0.2 SecretStorage-3.3.3 aioconsole-0.6.1 anyio-4.11.0 apscheduler-3.11.0 arrow-1.3.0 asyncssh-2.13.2 attrs-25.3.0 backoff-2.2.1 backports.tarfile-1.2.0 bcrypt-4.3.0 binaryornot-0.4.4 cachetools-5.5.2 certifi-2025.8.3 cffi-2.0.0 chardet-5.2.0 charset_normalizer-3.4.3 click-8.1.8 cloudpickle-3.1.1 cookiecutter-2.6.0 croniter-3.0.4 cryptography-46.0.1 dataclasses-json-0.5.6 decorator-5.2.1 deprecated-1.2.18 dill-0.4.0 diskcache-5.6.3 docker-7.1.0 docker-image-py-0.1.13 docstring-parser-0.17.0 durationpy-0.10 exceptiongroup-1.3.0 gitdb-4.0.12 gitpython-3.1.40 google-auth-2.40.3 googleapis-common-protos-1.70.0 gql-3.5.0 graphql-core-3.2.3 grpcio-1.75.0 grpcio-status-1.48.2 idna-3.10 importlib_metadata-8.7.0 invoke-2.2.0 jaraco.classes-3.4.0 jaraco.context-6.0.1 jaraco.functools-4.3.0 jeepney-0.9.0 jsonschema-4.25.1 jsonschema-specifications-2025.9.1 keyring-25.6.0 kubernetes-33.1.0 latch-2.65.1 latch-persistence-0.1.5 lyteidl-0.2.1 lytekit-0.15.28 lytekitplugins-pods-0.7.4 markdown-it-py-3.0.0 marshmallow-3.26.1 marshmallow-jsonschema-0.13.0 marshmallow_enum-1.5.1 mdurl-0.1.2 memory_profiler-0.61.0 more-itertools-10.8.0 multidict-6.6.4 mypy-extensions-1.1.0 natsort-8.4.0 oauthlib-3.3.1 orjson-3.11.3 packaging-25.0 paramiko-4.0.0 propcache-0.3.2 protobuf-3.20.3 protoc-gen-swagger-0.1.0 psutil-7.1.0 py-1.11.0 pyasn1-0.6.1 pyasn1-modules-0.4.2 pycparser-2.23 pygments-2.19.2 pyjwt-2.10.1 pynacl-1.6.0 python-json-logger-3.3.0 python-slugify-8.0.4 pytimeparse-1.1.8 pytz-2025.2 pyxattr-0.8.1 referencing-0.36.2 regex-2025.9.18 requests-2.32.5 requests-oauthlib-2.0.0 requests-toolbelt-1.0.0 responses-0.25.8 retry-0.9.2 rich-14.1.0 rpds-py-0.27.1 scp-0.15.0 setuptools-80.9.0 smmap-5.0.2 sniffio-1.3.1 sortedcontainers-2.4.0 statsd-3.3.0 text-unidecode-1.3 tqdm-4.67.1 types-python-dateutil-2.9.0.20250822 typing-extensions-4.15.0 typing-inspect-0.9.0 tzlocal-5.3.1 watchfiles-0.19.0 websocket-client-1.8.0 websockets-11.0.3 wrapt-1.17.3 yarl-1.20.1 zipp-3.23.0
+
+[91mWARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+[0m
+[91m
+[notice] A new release of pip is available: 23.0.1 -> 25.2
+[notice] To update, run: pip install --upgrade pip
+[0m
+ ---> 946eff05744d
+
+Step 8/18 : run mkdir /opt/latch
+
+
+ ---> Running in 17fbf96d2cc4
+
+[91mmkdir /opt/latch
+[0m
+ ---> 6cd659d818c2
+
+Step 9/18 : run apt-get update --yes &&     apt-get install --yes curl &&     curl         --location         --fail         --remote-name         https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh &&     `# Docs for -b and -p flags: https://docs.anaconda.com/anaconda/install/silent-mode/#linux-macos`     bash Mambaforge-Linux-x86_64.sh -b -p /opt/conda -u &&     rm Mambaforge-Linux-x86_64.sh
+
+
+ ---> Running in 2ef687e6cd43
+
+[91mapt-get update --yes &&     apt-get install --yes curl &&     curl         --location         --fail         --remote-name         https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh &&     `# Docs for -b and -p flags: https://docs.anaconda.com/anaconda/install/silent-mode/#linux-macos`     bash Mambaforge-Linux-x86_64.sh -b -p /opt/conda -u &&     rm Mambaforge-Linux-x86_64.sh
+[0m
+Get:1 http://deb.debian.org/debian bullseye InRelease [75.1 kB]
+
+Get:2 https://download.docker.com/linux/ubuntu bionic InRelease [64.4 kB]
+
+Get:3 http://deb.debian.org/debian-security bullseye-security InRelease [27.2 kB]
+
+Get:4 http://deb.debian.org/debian bullseye-updates InRelease [44.0 kB]
+
+Get:5 http://deb.debian.org/debian bullseye/main amd64 Packages [8066 kB]
+
+Get:6 http://deb.debian.org/debian-security bullseye-security/main amd64 Packages [406 kB]
+
+Get:7 http://deb.debian.org/debian bullseye-updates/main amd64 Packages.diff/Index [26.3 kB]
+
+Get:8 http://deb.debian.org/debian bullseye-updates/main amd64 Packages T-2023-12-29-1403.39-F-2023-07-31-2005.11.pdiff [6053 B]
+
+Get:8 http://deb.debian.org/debian bullseye-updates/main amd64 Packages T-2023-12-29-1403.39-F-2023-07-31-2005.11.pdiff [6053 B]
+
+Get:9 http://deb.debian.org/debian bullseye-updates/main amd64 Packages [18.8 kB]
+
+Fetched 8734 kB in 1s (5980 kB/s)
+Reading package lists...
+
+
+Reading package lists...
+
+
+Building dependency tree...
+
+Reading state information...
+
+
+The following additional packages will be installed:
+
+  libcurl4
+
+The following packages will be upgraded:
+  curl libcurl4
+
+2 upgraded, 0 newly installed, 0 to remove and 87 not upgraded.
+Need to get 619 kB of archives.
+After this operation, 2048 B of additional disk space will be used.
+Get:1 http://deb.debian.org/debian-security bullseye-security/main amd64 curl amd64 7.74.0-1.3+deb11u15 [272 kB]
+
+Get:2 http://deb.debian.org/debian-security bullseye-security/main amd64 libcurl4 amd64 7.74.0-1.3+deb11u15 [347 kB]
+
+[91mdebconf: delaying package configuration, since apt-utils is not installed
+[0m
+Fetched 619 kB in 0s (8642 kB/s)
+
+(Reading database ... 
+(Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%(Reading database ... 23659 files and directories currently installed.)
+Preparing to unpack .../curl_7.74.0-1.3+deb11u15_amd64.deb ...
+
+Unpacking curl (7.74.0-1.3+deb11u15) over (7.74.0-1.3+deb11u7) ...
+
+Preparing to unpack .../libcurl4_7.74.0-1.3+deb11u15_amd64.deb ...
+
+Unpacking libcurl4:amd64 (7.74.0-1.3+deb11u15) over (7.74.0-1.3+deb11u7) ...
+
+Setting up libcurl4:amd64 (7.74.0-1.3+deb11u15) ...
+
+Setting up curl (7.74.0-1.3+deb11u15) ...
+
+Processing triggers for libc-bin (2.31-13+deb11u6) ...
+
+[91m  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Tota[0m
+[91ml   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0[0m
+[91m  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+[0m
+[91m  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0[0m
+[91m  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+curl: (22) The requested URL returned error: 404 
+[0m
+The command '/usr/bin/env bash -o errexit -o pipefail -o nounset -o verbose -o errtrace -O inherit_errexit -O shift_verbose -c apt-get update --yes &&     apt-get install --yes curl &&     curl         --location         --fail         --remote-name         https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh &&     `# Docs for -b and -p flags: https://docs.anaconda.com/anaconda/install/silent-mode/#linux-macos`     bash Mambaforge-Linux-x86_64.sh -b -p /opt/conda -u &&     rm Mambaforge-Linux-x86_64.sh' returned a non-zero code: 22

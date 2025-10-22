@@ -1,0 +1,126 @@
+Step 1/18 : from 812206152185.dkr.ecr.us-west-2.amazonaws.com/latch-base:fe0b-main
+
+
+ ---> f23c37efcd53
+
+Step 2/18 : workdir /tmp/docker-build/work/
+
+
+ ---> Using cache
+
+ ---> dd16c2d4f334
+
+Step 3/18 : shell [     "/usr/bin/env", "bash",     "-o", "errexit",     "-o", "pipefail",     "-o", "nounset",     "-o", "verbose",     "-o", "errtrace",     "-O", "inherit_errexit",     "-O", "shift_verbose",     "-c" ]
+
+
+ ---> Using cache
+
+ ---> aaada0c60239
+
+Step 4/18 : env TZ='Etc/UTC'
+
+
+ ---> Using cache
+
+ ---> d6869bc03deb
+
+Step 5/18 : env LANG='en_US.UTF-8'
+
+
+ ---> Using cache
+
+ ---> ae2f7ca65880
+
+Step 6/18 : arg DEBIAN_FRONTEND=noninteractive
+
+
+ ---> Using cache
+
+ ---> f029b3f36a86
+
+Step 7/18 : run pip install latch==2.64.0
+
+
+ ---> Using cache
+
+ ---> 620458bd9642
+
+Step 8/18 : run mkdir /opt/latch
+
+
+ ---> Using cache
+
+ ---> a017db87fdd1
+
+Step 9/18 : RUN curl -L -o miniforge.sh         https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh     && bash miniforge.sh -b -p /mambaforge     && rm miniforge.sh
+
+
+ ---> Using cache
+
+ ---> 8a8574ab6479
+
+Step 10/18 : ENV PATH="/mambaforge/bin:$PATH"
+
+
+ ---> Using cache
+
+ ---> 6af1a9f503ff
+
+Step 11/18 : RUN conda config --set auto_activate_base false
+
+
+ ---> Using cache
+
+ ---> 8ffc43096688
+
+Step 12/18 : copy environment.yaml /opt/latch/environment.yaml
+
+
+ ---> Using cache
+
+ ---> c6ae6c13ea2e
+
+Step 13/18 : run mamba env create     --file /opt/latch/environment.yaml     --name curio-trekker
+
+
+ ---> Using cache
+
+ ---> 59a07e0e1f5d
+
+Step 14/18 : env PATH=/opt/conda/envs/curio-trekker/bin:$PATH
+
+
+ ---> Using cache
+
+ ---> dba91f353d3a
+
+Step 15/18 : copy . /root/
+
+
+ ---> 00e8c3e802d5
+
+Step 16/18 : arg tag
+
+
+ ---> Running in 2ff4fb11bc14
+
+ ---> a9ee01678edd
+
+Step 17/18 : env FLYTE_INTERNAL_IMAGE $tag
+
+
+ ---> Running in a92a9e7eb500
+
+ ---> 947b73531dfa
+
+Step 18/18 : workdir /root
+
+
+ ---> Running in a13b0b28096b
+
+ ---> 3b55545406ac
+
+Successfully built 3b55545406ac
+
+Successfully tagged 812206152185.dkr.ecr.us-west-2.amazonaws.com/35842_wf_init_trekker_pipeline_wf:0.2.3-ef98c6
+
